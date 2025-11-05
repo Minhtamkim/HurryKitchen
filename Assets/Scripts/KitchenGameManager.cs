@@ -26,7 +26,7 @@ public class KitchenGameManager : MonoBehaviour {
     private State state;
     private float countdownToStartTimer = 3f;
     private float gamePlayingTimer;
-    private float gamePlayingTimerMax = 30f;
+    private float gamePlayingTimerMax = 250f;
     private bool isGamePaused = false;
 
 
@@ -107,6 +107,12 @@ public class KitchenGameManager : MonoBehaviour {
 
             OnGameUnpaused?.Invoke(this, EventArgs.Empty);
         }
+    }
+    public void AddPlayingTime(float extraSeconds)
+    {
+        if (!IsGamePlaying()) return;
+        gamePlayingTimer += extraSeconds;
+        gamePlayingTimer = Mathf.Clamp(gamePlayingTimer, 0f, gamePlayingTimerMax);
     }
 
 }
