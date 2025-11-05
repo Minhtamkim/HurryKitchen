@@ -1672,10 +1672,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "SE183068 - Kim Ng\u1ECDc Minh T\xE2m\nSE183202 - Hu\u1EF3nh Vi\u1EC7t
-    Khoa  \nSE184821 - Nguy\u1EC5n Ph\xFAc Duy\nSE180056 - L\xEA Ph\xFAc H\u1EADu\nSE180108
-    - V\xF5 Hu\u1EF3nh Tu\u1EA5n \u0110an \nSE183064 - Tr\u1EA7n Trung Hi\u1EBFu
-    \n"
+  m_text: "SE183068 - Kim Ngoc Minh Tam\nSE183202 - Huynh Viet Khoa  \nSE184821 -
+    Nguyen Phuc Duy\nSE180056 - Le Phuc Hau\nSE180108 - Vo Huynh Tuan Dan \nSE183064
+    - Tran Trung Hieu \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
